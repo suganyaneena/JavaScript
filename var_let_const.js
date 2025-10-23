@@ -1,5 +1,5 @@
 
-// var variable to declare and how to used:
+// var variable to declare and how to used::
 
 //variable Declaration
 var a;
